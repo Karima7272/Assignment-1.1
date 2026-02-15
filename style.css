@@ -1,0 +1,145 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+:root{ 
+  --bg: #e8eeff;
+
+  --card: #ffffff;
+
+  --primary: #2f35d4;
+
+  --primary-dark: #2328b7;
+
+}
+
+body{
+
+height: 100vh;
+display: grid;
+place-items: center;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+background-color: #e8eeff;
+
+}
+
+
+.card{
+height: 500px;
+width: 350px;
+background-color: #ffffff;
+border-radius: 20px;
+overflow: hidden;
+text-align: center;
+justify-content: center;
+
+}
+
+
+.cardhero{
+height: 170px;
+background: #2f35d4;
+text-align:center ;
+
+}
+
+.cardh1{
+
+padding: 10px 40px;
+text-align: center;
+
+}
+
+.cardp{
+
+padding:10px  40px;
+text-align: center;
+text-align: center;
+}
+
+.Buttonp{
+
+    padding:5px  60px;
+    padding-bottom: 10px;
+display: flex;
+flex-direction: columns;
+text-align: center;
+    
+}
+
+.button{
+
+background-color: #2328b7;
+color: #ffffff;
+padding:10px 50px 10px 50px ;
+border-radius: 10px;
+border: #ffffff;
+font-size: 14px;
+text-align: center;
+justify-content: center;
+
+}
+
+.carda{
+text-align: center;
+text-align: center;
+padding:50px  120px;
+color: black;
+text-decoration: none;
+padding-top: 100px;
+}
+
+.plan{
+
+    display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+gap: 10px;
+padding: 20px 50px;
+
+align-items: center;
+}
+
+
+.Leftplan{
+
+
+ display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+gap: 20px;
+text-align: left;
+}
+
+
+.planicon{
+height: 40px;
+width: 40px;
+background-color: var(--bg);
+padding: 10px 10px;
+border-radius: 100px;
+display: flex;
+align-items: center;
+justify-content: center;
+
+}
+
+
+.plana{
+
+padding-right: 20px;
+
+}
+
+
+.plantitle{
+
+color: black;
+font-size: 18px;
+font-weight: bold;
+
+
+}
